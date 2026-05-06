@@ -30,6 +30,8 @@ File extension: `.prefs`
 
 1. Launch the Wizard: Use any of the access methods above to open the `Import CUBRID Connection` wizard.
 2. Upload Configuration: Click the `Browse...` button to select your `.prefs` file. Then click `Next` button.
+    - CA/CM AdminMode prefs File : $WORKSPACE/.metadata/org.eclipse.core.runtime/com.cubrid.cubridmanager.ui.prefs
+    - CM QueryMode prefs file : $WORKSPACE/.metadata/org.eclipse.core.runtime/com.cubrid.cubridquery.ui.prefs
 
 <img width="681" height="382" alt="screenshot 7" src="https://github.com/user-attachments/assets/909e5ac2-1ed4-43ba-9883-4fa107f6ff38" />
 
