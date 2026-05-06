@@ -8,13 +8,15 @@ The **CUBRID DBeaver External Plugin** provides additional tools to extend DBeav
 
 <img width="735" height="442" alt="screenshot 1" src="https://github.com/user-attachments/assets/eeba17e2-3ed4-4b14-8def-389bccc094a2" />
 
-3. Click `Add...` button and enter the plugin update site URL: https://cam.buabu.duckdns.org/cam/
+3. Click `Add...` button and enter the plugin update site URL: 
+    - [https://ftp.cubrid.org/cubrid_labs/cubrid-dbeaver-external/VersionName](https://ftp.cubrid.org/cubrid_labs/cubrid-dbeaver-external)
+    - 'CUBRID-DBeaver-Plugins-1.0.0.zip' in https://github.com/CUBRID/cubrid-dbeaver-plugins/releases 
 
-<img width="735" height="423" alt="screenshot 2" src="https://github.com/user-attachments/assets/17cfa1f6-4b32-4165-8c8f-29a84c3c8798" />
+<img width="735" height="428" alt="image" src="https://github.com/user-attachments/assets/f3182ead-269a-478d-b52f-cb563c37d34a" />
 
 4. Select the desired CUBRID features from the list, then click `Next` button.
 
-<img width="735" height="428" alt="screenshot 3" src="https://github.com/user-attachments/assets/8de3f55b-7019-4d67-8248-9d03e3eab933" />
+<img width="735" height="428" alt="image" src="https://github.com/user-attachments/assets/a30ed7ef-8cbf-4eda-b40b-2d1051466209" />
 
 5. Click `Finish` button and follow the prompts to complete the installation.
 
