@@ -9,7 +9,7 @@ The **CUBRID DBeaver External Plugin** provides additional tools to extend DBeav
 <img width="735" height="442" alt="screenshot 1" src="https://github.com/user-attachments/assets/eeba17e2-3ed4-4b14-8def-389bccc094a2" />
 
 3. Click `Add...` button and enter the plugin update site URL: 
-    - [https://ftp.cubrid.org/cubrid_labs/cubrid-dbeaver-external/VersionName](https://ftp.cubrid.org/cubrid_labs/cubrid-dbeaver-external)
+    - https://ftp.cubrid.org/cubrid_labs/cubrid-dbeaver-external/latest
     - 'CUBRID-DBeaver-Plugins-1.0.0.zip' in https://github.com/CUBRID/cubrid-dbeaver-plugins/releases 
 
 <img width="735" height="428" alt="image" src="https://github.com/user-attachments/assets/f3182ead-269a-478d-b52f-cb563c37d34a" />
